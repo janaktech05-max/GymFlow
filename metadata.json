@@ -1,0 +1,6 @@
+{
+  "name": "IronGrid Gym Management",
+  "description": "Complete multi-role gym management system for memberships, QR attendance, billing, trainers, workouts, diet plans, and analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
